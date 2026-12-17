@@ -8,6 +8,10 @@ Die vollständige Entwicklungshistorie bis zur Extraktion steht im
 CHANGELOG.md des LMOnext-Kernprojekts unter den Abschnitten
 `addon/tipp/*`.
 
+## Version 1.6.1
+
+- homepage in addon.json zeigt auf die umbenannte GitHub-Organisation (github.com/lmonext/...), damit der Update-Check im Addon-Manager Releases ohne Umweg über die alte Adresse findet (addon.json).
+
 ## Version 1.6.0
 
 - Neu: Admin-Tab "Auswertung" (bisher nur ein Platzhaltertext) zeigt jetzt

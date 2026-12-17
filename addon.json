@@ -1,13 +1,13 @@
 {
     "name": "tipp",
-    "version": "1.6.0",
+    "version": "1.6.1",
     "description": {
         "de": "Tippspiel-System mit Anmeldung, Tippabgabe, Auswertung und Joker-Regeln.",
         "en": "Betting game system with registration, tip submission, evaluation and joker rules."
     },
     "author": "Dietmar Kersting, Torsten Hofmann",
     "license": "GPL-3.0-only",
-    "homepage": "https://github.com/lmonext-org/addon-tipp",
+    "homepage": "https://github.com/lmonext/lmonext_addon-tipp",
     "min_core_version": "1.9.0",
     "type": "both",
     "admin_actions": [
